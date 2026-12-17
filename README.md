@@ -48,16 +48,20 @@ About (ⓘ). **UVM is not supported.** Xilinx and Intel chips need their vendors
 
 ## Download and install
 
+**Easiest: open [silakon.pages.dev](https://silakon.pages.dev).** On Linux you can also paste one line into a terminal:
+
+    curl -fsSL https://silakon.pages.dev/install | bash
+
 Download links (also on the **Releases** page, on the right of this page, where each file has a `.sha256` next to it):
 
-- Linux: [silakon-studio-0.1.0-free-linux-x64.tar.xz](https://silakon.chesslumen.com/download/silakon-studio-0.1.0-free-linux-x64.tar.xz) (444 MB)
+- Linux: [silakon-studio-0.1.2-free-linux-x64.tar.xz](https://silakon.chesslumen.com/download/silakon-studio-0.1.2-free-linux-x64.tar.xz) (463 MB)
 - Windows: [silakon-studio-0.1.0-free-windows.zip](https://silakon.chesslumen.com/download/silakon-studio-0.1.0-free-windows.zip) (671 MB, preview)
 
 **Linux** (64-bit, Python 3.10 or newer; tested on Ubuntu):
 
-1. Download `silakon-studio-0.1.0-free-linux-x64.tar.xz`.
-2. Unpack it: `tar -xf silakon-studio-0.1.0-free-linux-x64.tar.xz`
-3. Install it: `cd silakon-studio-0.1.0-free && ./install.sh` (no administrator rights needed)
+1. Download `silakon-studio-0.1.2-free-linux-x64.tar.xz`.
+2. Unpack it: `tar -xf silakon-studio-0.1.2-free-linux-x64.tar.xz`
+3. Install it: `cd silakon-studio-0.1.2-free && ./install.sh` (no administrator rights needed)
 4. Start it from the applications menu, or type `silakon studio`.
 
 The Verilator simulator also needs a C++ compiler: `sudo apt install g++ make`. Icarus works without it.
