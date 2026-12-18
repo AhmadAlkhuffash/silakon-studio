@@ -23,9 +23,11 @@ designs never leave your computer). No setup of separate tools; updates install 
   proves your own `assert property` / `cover property` lines.
 - **FPGA fit and speed** for Lattice iCE40 and ECP5 (nextpnr): resources used and maximum clock, with the slowest
   path in plain words.
+- **Signal recorder** (new in 0.1.3): see signals from inside the running FPGA in Waves (a library block + the Board
+  window). Tested in simulation only, not yet on a real board.
 - **Put it on a board** (new): pin file, bitstream and programming over USB (openFPGALoader) for iCEBreaker,
   iCEstick, Tang Nano 1K/4K/9K/20K, Tang Primer 20K, ULX3S and Colorlight i5, and a clock (PLL) helper.
-- **Library**: 19 ready-made blocks (FIFOs incl. two-clock, UART, SPI, I2C, CRC, debouncer, ...), each checked by running its tests, plus
+- **Library**: 32 ready-made blocks (FIFOs incl. two-clock, UART, SPI, I2C, CRC, VGA, PS/2, LED strips, servo, ...), each checked by running its tests, plus
   community and team package lists shared through git.
 - **VHDL** (new): check, simulate (GHDL), waveforms, synthesis, schematic and FPGA fit, also mixed with Verilog.
 - **Tests in Python or VUnit** (new): cocotb tests (Linux) and VUnit `run.py` files (VHDL), PASS/FAIL per test.
@@ -54,14 +56,14 @@ About (ⓘ). **UVM is not supported.** Xilinx and Intel chips need their vendors
 
 Download links (also on the **Releases** page, on the right of this page, where each file has a `.sha256` next to it):
 
-- Linux: [silakon-studio-0.1.2-free-linux-x64.tar.xz](https://silakon.chesslumen.com/download/silakon-studio-0.1.2-free-linux-x64.tar.xz) (463 MB)
+- Linux: [silakon-studio-0.1.3-free-linux-x64.tar.xz](https://silakon.chesslumen.com/download/silakon-studio-0.1.3-free-linux-x64.tar.xz) (464 MB)
 - Windows: [silakon-studio-0.1.0-free-windows.zip](https://silakon.chesslumen.com/download/silakon-studio-0.1.0-free-windows.zip) (671 MB, preview)
 
 **Linux** (64-bit, Python 3.10 or newer; tested on Ubuntu):
 
-1. Download `silakon-studio-0.1.2-free-linux-x64.tar.xz`.
-2. Unpack it: `tar -xf silakon-studio-0.1.2-free-linux-x64.tar.xz`
-3. Install it: `cd silakon-studio-0.1.2-free && ./install.sh` (no administrator rights needed)
+1. Download `silakon-studio-0.1.3-free-linux-x64.tar.xz`.
+2. Unpack it: `tar -xf silakon-studio-0.1.3-free-linux-x64.tar.xz`
+3. Install it: `cd silakon-studio-0.1.3-free && ./install.sh` (no administrator rights needed)
 4. Start it from the applications menu, or type `silakon studio`.
 
 The Verilator simulator also needs a C++ compiler: `sudo apt install g++ make`. Icarus works without it.
