@@ -53,11 +53,11 @@ About (ⓘ). **UVM is not supported.** Xilinx and Intel chips need their vendors
 **Open [silakon.pages.dev](https://silakon.pages.dev) and press the button for your system.** It downloads a normal
 double-click installer. The same files are on the **Releases** page (each with a `.sha256` next to it):
 
-- Ubuntu: [silakon-studio-0.1.5-linux-amd64.deb](https://silakon.chesslumen.com/download/silakon-studio-0.1.5-linux-amd64.deb) (447 MB)
+- Ubuntu: [silakon-studio-0.1.6-linux-amd64.deb](https://silakon.chesslumen.com/download/silakon-studio-0.1.6-linux-amd64.deb) (447 MB)
 - Windows: [silakon-studio-0.1.5-windows-setup.exe](https://silakon.chesslumen.com/download/silakon-studio-0.1.5-windows-setup.exe) (309 MB, preview)
 
 **Ubuntu** (64-bit): double-click the file, click **Install**, then open **Silakon Studio** from your applications.
-If double-click does nothing: `sudo apt install ./silakon-studio-0.1.5-linux-amd64.deb`.
+If double-click does nothing: `sudo apt install ./silakon-studio-0.1.6-linux-amd64.deb`.
 The Verilator simulator also needs a C++ compiler (`g++` and `make`); Icarus works without it.
 
 **Windows 10/11** (preview, not yet tested on a real Windows PC): double-click the file. If Windows says "Windows
