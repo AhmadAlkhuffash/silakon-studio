@@ -56,14 +56,14 @@ About (ⓘ). **UVM is not supported.** Xilinx and Intel chips need their vendors
 
 Download links (also on the **Releases** page, on the right of this page, where each file has a `.sha256` next to it):
 
-- Linux: [silakon-studio-0.1.3-free-linux-x64.tar.xz](https://silakon.chesslumen.com/download/silakon-studio-0.1.3-free-linux-x64.tar.xz) (464 MB)
+- Linux: [silakon-studio-0.1.4-free-linux-x64.tar.xz](https://silakon.chesslumen.com/download/silakon-studio-0.1.4-free-linux-x64.tar.xz) (464 MB)
 - Windows: [silakon-studio-0.1.0-free-windows.zip](https://silakon.chesslumen.com/download/silakon-studio-0.1.0-free-windows.zip) (671 MB, preview)
 
 **Linux** (64-bit, Python 3.10 or newer; tested on Ubuntu):
 
-1. Download `silakon-studio-0.1.3-free-linux-x64.tar.xz`.
-2. Unpack it: `tar -xf silakon-studio-0.1.3-free-linux-x64.tar.xz`
-3. Install it: `cd silakon-studio-0.1.3-free && ./install.sh` (no administrator rights needed)
+1. Download `silakon-studio-0.1.4-free-linux-x64.tar.xz`.
+2. Unpack it: `tar -xf silakon-studio-0.1.4-free-linux-x64.tar.xz`
+3. Install it: `cd silakon-studio-0.1.4-free && ./install.sh` (no administrator rights needed)
 4. Start it from the applications menu, or type `silakon studio`.
 
 The Verilator simulator also needs a C++ compiler: `sudo apt install g++ make`. Icarus works without it.
@@ -89,6 +89,11 @@ version and system, your plan (Free or Pro, and its end date) and those computer
 use (TERMS.md). The same check says whether a newer version exists; it is downloaded only when you press Update now.
 Without internet Silakon keeps working for 14 days after the last check.
 
+When you make an account with an e-mail address and a password, the server sends one e-mail with a link to that
+address (sent through Gmail, so Google handles that message), and the account works after the link is opened. If you
+use **Continue with Google** instead (new in 0.1.4), Google tells the server only your e-mail address, that Google has
+checked it, and an account number; no password is kept for that account.
+
 Otherwise Silakon goes online only when you press a button that needs it (Community package lists, team Get latest
 / Send my commits), and then only to the address you entered. No usage data about what you do in the app.
 
@@ -102,5 +107,5 @@ Otherwise Silakon goes online only when you press a button that needs it (Commun
 
 ## Feedback
 
-Open an issue on this page: what you tried, what you expected, what happened, and your system (Linux distribution or
-Windows version). For a problem with a design, Studio's **📦 Get help** button makes a zip with only the files needed.
+Use the form at https://silakon.chesslumen.com/feedback: what you tried, what you expected, what happened, and your
+system (Linux distribution or Windows version). For a problem with a design, Studio's **📦 Get help** button makes a zip with only the files needed.
