@@ -4,8 +4,9 @@ A workspace for Verilog and SystemVerilog that runs on your own computer: one do
 open-source chip tools, and checks that explain problems in plain words. A free Silakon account is needed (your
 designs never leave your computer). No setup of separate tools; updates install with one click.
 
-> **Preview release.** Built and tested on Ubuntu Linux. The Windows version has **not yet been run on a real
-> Windows PC**, and programming FPGA boards has **not yet been tested on a real board**. Please report what happens
+> **Preview release.** Built and tested on Ubuntu Linux. The Windows version is a **preview**: one outside user
+> installed and used an earlier version (0.1.5) on Windows; this version has not yet been tested on a Windows PC.
+> Programming FPGA boards has **not yet been tested on a real board**. Please report what happens
 > (see "Feedback" below).
 
 ## What it does
@@ -62,7 +63,7 @@ double-click installer. The same files are on the **Releases** page (each with a
 If double-click does nothing: `sudo apt install ./silakon-studio-0.1.7-linux-amd64.deb`.
 The Verilator simulator also needs a C++ compiler (`g++` and `make`); Icarus works without it.
 
-**Windows 10/11** (preview, not yet tested on a real Windows PC): double-click the file. If Windows says "Windows
+**Windows 10/11** (preview, tried by one outside user so far): double-click the file. If Windows says "Windows
 protected your PC", click **More info**, then **Run anyway** (Silakon is not signed with a paid certificate yet). Then
 **Install** and **Finish**. No administrator rights needed.
 
