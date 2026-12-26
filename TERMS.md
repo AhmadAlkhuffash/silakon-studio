@@ -1,6 +1,6 @@
 # Silakon Studio: terms of use (free edition)
 
-Approved by the owner 2026-12-14. Not reviewed by a lawyer yet.
+Approved by the owner 2026-12-14; rules 4 to 6 under "You may not" added 2026-12-26. Not reviewed by a lawyer yet.
 
 Copyright (c) 2026 Ahmad Alkhuffash (Silakon). All rights reserved, except as allowed below.
 
@@ -15,6 +15,12 @@ You may not:
 1. Sell Silakon Studio, or include it in something you sell.
 2. Change Silakon Studio's own code and give the changed version to others.
 3. Remove the copyright and licence notices.
+4. Copy Silakon Studio's own code (including the code of its screens), in whole or in large parts, into another
+   program, website or product, by hand or with any tool, including AI tools. Building your own tool with similar
+   features is fine; copying Silakon's code is not.
+5. Take apart Silakon Studio's compiled or scrambled code (decompile or unscramble it), or get round its account, plan,
+   ban or update checks, except where the law of your country allows this in spite of these terms.
+6. Give Silakon Studio's code or the official library blocks to an AI tool so that it makes a copy of them.
 
 The bundled third-party tools (listed in `THIRD_PARTY.md`) are not covered by these terms: each keeps its own
 licence, and those licences give you their rights in full. The official library blocks have their own terms
