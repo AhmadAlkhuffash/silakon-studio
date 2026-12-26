@@ -14,7 +14,7 @@ designs never leave your computer). No setup of separate tools; updates install 
 - **Editor**: errors underlined while you type (Icarus Verilog, Verilator and slang), each explained in plain words.
   A one-click **Fix** for common mistakes, offered only when re-running the tools shows that the fix removes the error.
   Go to definition, find uses, autocomplete, Insert instance, Format Document.
-- **Files** (new in 0.1.7): drag and drop files and folders in the file list, or drag them in from File Explorer / Files;
+- **Files**: drag and drop files and folders in the file list, or drag them in from File Explorer / Files;
   right-click for New file, Rename or move, Move to trash, Show in File Explorer.
 - **Simulate**: Icarus Verilog or Verilator. "Auto" picks Verilator when Icarus cannot read your SystemVerilog.
   Waveforms in the app, plus **wave tracing**: click a signal to see which code lines drove its value.
@@ -30,7 +30,8 @@ designs never leave your computer). No setup of separate tools; updates install 
   window). Tested in simulation only, not yet on a real board.
 - **Put it on a board** (new): pin file, bitstream and programming over USB (openFPGALoader) for iCEBreaker,
   iCEstick, Tang Nano 1K/4K/9K/20K, Tang Primer 20K, ULX3S and Colorlight i5, and a clock (PLL) helper.
-- **Library**: 32 ready-made blocks (FIFOs incl. two-clock, UART, SPI, I2C, CRC, VGA, PS/2, LED strips, servo, ...), each checked by running its tests, plus
+- **Library**: 67 ready-made blocks (FIFOs incl. two-clock, UART incl. automatic baud rate, SPI, I2C master and slave, CRC, VGA,
+  HDMI/DVI encoder, PS/2, LED strips, servo, PID controller, filters, LCD, LED displays, sensors, ...), each checked by running its tests, plus
   community and team package lists shared through git.
 - **VHDL** (new): check, simulate (GHDL), waveforms, synthesis, schematic and FPGA fit, also mixed with Verilog.
 - **Tests in Python or VUnit** (new): cocotb tests (Linux) and VUnit `run.py` files (VHDL), PASS/FAIL per test.
@@ -39,7 +40,8 @@ designs never leave your computer). No setup of separate tools; updates install 
   designer that writes the code, the module hierarchy, which file needs which, and a documentation page.
 - **Editor**: go to definition, rename across files (F2), number values on hover, folding, snippets, format, and
   optional style hints (Verible for Verilog, VSG for VHDL).
-- **Learn and practise**: 21 runnable explanations of Verilog constructs and 12 graded exercises.
+- **Learn and practise**: 35 runnable explanations of Verilog constructs and 21 graded exercises.
+- **Settings** (new in 0.1.9): editor text size, indentation, wrap long lines, and saving automatically.
 - History of every save, git status and commit, project import (.f, Vivado .xpr, Quartus .qsf), coverage, regression runs.
 
 The AI assistant is **not** part of the free edition.
@@ -56,11 +58,11 @@ About (ⓘ). **UVM is not supported.** Xilinx and Intel chips need their vendors
 **Open [silakon.pages.dev](https://silakon.pages.dev) and press the button for your system.** It downloads a normal
 double-click installer. The same files are on the **Releases** page (each with a `.sha256` next to it):
 
-- Ubuntu: [silakon-studio-0.1.7-linux-amd64.deb](https://silakon.chesslumen.com/download/silakon-studio-0.1.7-linux-amd64.deb) (446 MB)
-- Windows: [silakon-studio-0.1.7-windows-setup.exe](https://silakon.chesslumen.com/download/silakon-studio-0.1.7-windows-setup.exe) (309 MB, preview)
+- Ubuntu: [silakon-studio-0.1.9-linux-amd64.deb](https://silakon.chesslumen.com/download/silakon-studio-0.1.9-linux-amd64.deb) (446 MB)
+- Windows: [silakon-studio-0.1.9-windows-setup.exe](https://silakon.chesslumen.com/download/silakon-studio-0.1.9-windows-setup.exe) (310 MB, preview)
 
 **Ubuntu** (64-bit): double-click the file, click **Install**, then open **Silakon Studio** from your applications.
-If double-click does nothing: `sudo apt install ./silakon-studio-0.1.7-linux-amd64.deb`.
+If double-click does nothing: `sudo apt install ./silakon-studio-0.1.9-linux-amd64.deb`.
 The Verilator simulator also needs a C++ compiler (`g++` and `make`); Icarus works without it.
 
 **Windows 10/11** (preview, tried by one outside user so far): double-click the file. If Windows says "Windows
@@ -104,4 +106,4 @@ Otherwise Silakon goes online only when you press a button that needs it (Commun
 ## Feedback
 
 Use the form at https://silakon.chesslumen.com/feedback: what you tried, what you expected, what happened, and your
-system (Linux distribution or Windows version). For a problem with a design, Studio's **📦 Get help** button makes a zip with only the files needed.
+system (Linux distribution or Windows version). For a problem with a design, Studio's **Get help** button makes a zip with only the files needed.
