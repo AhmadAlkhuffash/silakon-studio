@@ -41,7 +41,9 @@ designs never leave your computer). No setup of separate tools; updates install 
 - **Editor**: go to definition, rename across files (F2), number values on hover, folding, snippets, format, and
   optional style hints (Verible for Verilog, VSG for VHDL).
 - **Learn and practise**: 35 runnable explanations of Verilog constructs and 21 graded exercises.
-- **Settings** (new in 0.1.9): editor text size, indentation, wrap long lines, and saving automatically.
+- **Settings**: editor text size, indentation, wrap long lines, and saving automatically.
+- **Reconnects by itself** (new in 0.1.10): if the connection drops or Studio stops (for example after a crash), the
+  window waits and carries on when Studio is back. Open files and unsaved changes stay.
 - History of every save, git status and commit, project import (.f, Vivado .xpr, Quartus .qsf), coverage, regression runs.
 
 The AI assistant is **not** part of the free edition.
@@ -58,11 +60,11 @@ About (ⓘ). **UVM is not supported.** Xilinx and Intel chips need their vendors
 **Open [silakon.pages.dev](https://silakon.pages.dev) and press the button for your system.** It downloads a normal
 double-click installer. The same files are on the **Releases** page (each with a `.sha256` next to it):
 
-- Ubuntu: [silakon-studio-0.1.9-linux-amd64.deb](https://silakon.chesslumen.com/download/silakon-studio-0.1.9-linux-amd64.deb) (446 MB)
-- Windows: [silakon-studio-0.1.9-windows-setup.exe](https://silakon.chesslumen.com/download/silakon-studio-0.1.9-windows-setup.exe) (310 MB, preview)
+- Ubuntu: [silakon-studio-0.1.10-linux-amd64.deb](https://silakon.chesslumen.com/download/silakon-studio-0.1.10-linux-amd64.deb) (448 MB)
+- Windows: [silakon-studio-0.1.10-windows-setup.exe](https://silakon.chesslumen.com/download/silakon-studio-0.1.10-windows-setup.exe) (310 MB, preview)
 
 **Ubuntu** (64-bit): double-click the file, click **Install**, then open **Silakon Studio** from your applications.
-If double-click does nothing: `sudo apt install ./silakon-studio-0.1.9-linux-amd64.deb`.
+If double-click does nothing: `sudo apt install ./silakon-studio-0.1.10-linux-amd64.deb`.
 The Verilator simulator also needs a C++ compiler (`g++` and `make`); Icarus works without it.
 
 **Windows 10/11** (preview, tried by one outside user so far): double-click the file. If Windows says "Windows
