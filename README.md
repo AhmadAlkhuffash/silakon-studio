@@ -1,8 +1,8 @@
 # Silakon Studio (free edition)
 
 A workspace for Verilog and SystemVerilog that runs on your own computer: one download gives you the editor, the
-open-source chip tools, and checks that explain problems in plain words. A free Silakon account is needed (your
-designs never leave your computer). No setup of separate tools; updates install with one click.
+open-source chip tools, and checks that explain problems in plain words. No account needed to start; a free Silakon
+account adds one-click updates and Pro (your designs never leave your computer either way). No setup of separate tools.
 
 > **Preview release.** Built and tested on Ubuntu Linux. The Windows version is a **preview**: one outside user
 > installed and used an earlier version (0.1.5) on Windows; this version has not yet been tested on a Windows PC.
@@ -30,8 +30,9 @@ designs never leave your computer). No setup of separate tools; updates install 
   window). Tested in simulation only, not yet on a real board.
 - **Put it on a board** (new): pin file, bitstream and programming over USB (openFPGALoader) for iCEBreaker,
   iCEstick, Tang Nano 1K/4K/9K/20K, Tang Primer 20K, ULX3S and Colorlight i5, and a clock (PLL) helper.
-- **Library**: 67 ready-made blocks (FIFOs incl. two-clock, UART incl. automatic baud rate, SPI, I2C master and slave, CRC, VGA,
-  HDMI/DVI encoder, PS/2, LED strips, servo, PID controller, filters, LCD, LED displays, sensors, ...), each checked by running its tests, plus
+- **Library**: 79 ready-made blocks (FIFOs incl. two-clock, UART incl. automatic baud rate, SPI, I2C master and slave, CRC, VGA,
+  HDMI/DVI encoder, PS/2, LED strips, servo, PID controller, filters, LCD, LED displays, sensors, and (new in 0.1.11) processor parts:
+  RISC-V decoder, ALU, register file, divider, cache, floating-point add and multiply, and a small RISC-V CPU, ...), each checked by running its tests, plus
   community and team package lists shared through git.
 - **VHDL** (new): check, simulate (GHDL), waveforms, synthesis, schematic and FPGA fit, also mixed with Verilog.
 - **Tests in Python or VUnit** (new): cocotb tests (Linux) and VUnit `run.py` files (VHDL), PASS/FAIL per test.
@@ -42,6 +43,8 @@ designs never leave your computer). No setup of separate tools; updates install 
   optional style hints (Verible for Verilog, VSG for VHDL).
 - **Learn and practise**: 35 runnable explanations of Verilog constructs and 21 graded exercises.
 - **Settings**: editor text size, indentation, wrap long lines, and saving automatically.
+- **Use it without an account** (new in 0.1.11): press **Try Silakon without an account** on the first screen.
+- **Open from a GitHub link** (new in 0.1.11): paste the link of any public GitHub repository to get it as a new project.
 - **Reconnects by itself** (new in 0.1.10): if the connection drops or Studio stops (for example after a crash), the
   window waits and carries on when Studio is back. Open files and unsaved changes stay.
 - History of every save, git status and commit, project import (.f, Vivado .xpr, Quartus .qsf), coverage, regression runs.
@@ -60,11 +63,11 @@ About (ⓘ). **UVM is not supported.** Xilinx and Intel chips need their vendors
 **Open [silakon.pages.dev](https://silakon.pages.dev) and press the button for your system.** It downloads a normal
 double-click installer. The same files are on the **Releases** page (each with a `.sha256` next to it):
 
-- Ubuntu: [silakon-studio-0.1.10-linux-amd64.deb](https://silakon.chesslumen.com/download/silakon-studio-0.1.10-linux-amd64.deb) (448 MB)
-- Windows: [silakon-studio-0.1.10-windows-setup.exe](https://silakon.chesslumen.com/download/silakon-studio-0.1.10-windows-setup.exe) (310 MB, preview)
+- Ubuntu: [silakon-studio-0.1.11-linux-amd64.deb](https://silakon.com/download/silakon-studio-0.1.11-linux-amd64.deb) (448 MB)
+- Windows: [silakon-studio-0.1.11-windows-setup.exe](https://silakon.com/download/silakon-studio-0.1.11-windows-setup.exe) (310 MB, preview)
 
 **Ubuntu** (64-bit): double-click the file, click **Install**, then open **Silakon Studio** from your applications.
-If double-click does nothing: `sudo apt install ./silakon-studio-0.1.10-linux-amd64.deb`.
+If double-click does nothing: `sudo apt install ./silakon-studio-0.1.11-linux-amd64.deb`.
 The Verilator simulator also needs a C++ compiler (`g++` and `make`); Icarus works without it.
 
 **Windows 10/11** (preview, tried by one outside user so far): double-click the file. If Windows says "Windows
@@ -82,7 +85,9 @@ The first start opens a small example project with an 8-step guide (about 10 min
 
 Everything runs on your computer, and your designs are never sent anywhere. Studio listens on 127.0.0.1 only.
 
-Silakon needs a free account. At start, at most once a day, the app tells the Silakon server your account token,
+Silakon works without an account; then the app sends no account check and no computer code to the Silakon server (the
+sign-in screen only asks the server which ways of signing in it offers). With a free account (needed for one-click
+updates, Pro and what else uses the Silakon server), at start, at most once a day, the app tells the Silakon server your account token,
 the Silakon version, the system (Linux or Windows) and a code made from your computer's id (a hash, not the id
 itself). The server keeps your e-mail address, a hash of your password, when you joined and were last seen, that
 version and system, your plan (Free or Pro, and its end date) and those computer codes, so that accounts can be checked and banned for breaking the terms of
@@ -107,5 +112,5 @@ Otherwise Silakon goes online only when you press a button that needs it (Commun
 
 ## Feedback
 
-Use the form at https://silakon.chesslumen.com/feedback: what you tried, what you expected, what happened, and your
+Use the form at https://silakon.com/feedback: what you tried, what you expected, what happened, and your
 system (Linux distribution or Windows version). For a problem with a design, Studio's **Get help** button makes a zip with only the files needed.

@@ -33,7 +33,8 @@ for any use: check your own designs.
 
 Approved by the owner 2026-12-17. Not reviewed by a lawyer yet.
 
-1. Silakon Studio needs a free Silakon account. One person per account; keep your password to yourself.
+1. You can use Silakon Studio without an account. One-click updates, Pro and what else uses the Silakon server need a
+   free Silakon account. One person per account; keep your password to yourself.
 2. You must not: share, sell or publish the paid AI model or a paid licence; break, remove or get round the account
    check, the update check or the ban; attack or overload the Silakon server; use Silakon for anything illegal.
 3. If you break these terms, Silakon may close your account for good ("ban"), with or without warning. A ban also
