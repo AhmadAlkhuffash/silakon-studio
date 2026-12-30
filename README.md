@@ -2,8 +2,8 @@
 
 A workspace for Verilog and SystemVerilog that runs on your own computer: one download gives you the editor, the
 open-source chip tools, and checks that explain problems in plain words. No account needed to start; a free Silakon
-account adds library blocks, Practice answer checking and one-click updates; Plus and Pro go on sale soon (your
-designs stay on your computer either way). No setup of separate tools.
+account adds library blocks, Practice answer checking and one-click updates; Plus and Pro add more (see
+https://silakon.com/pricing; your designs stay on your computer either way). No setup of separate tools.
 
 > **Preview release.** Built and tested on Ubuntu Linux. The Windows version is a **preview**: one outside user
 > installed and used an earlier version (0.1.5) on Windows; this version has not yet been tested on a Windows PC.
