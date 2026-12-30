@@ -92,7 +92,7 @@ Studio listens on 127.0.0.1 only.
 Silakon works without an account; then the app sends no account check and no computer code to the Silakon server
 (the sign-in screen only asks the server which ways of signing in it offers). With a free account (needed for one-
 click updates, library blocks, Plus, Pro and what else uses the Silakon server), at start, at most once a day, the
-app tells the Silakon server your account token, the Silakon version, the system (Linux or Windows) and a code made
+app tells the Silakon server your account token, the Silakon version, the system (Linux, Windows or macOS) and a code made
 from your computer's id (a hash, not the id itself). The server keeps your e-mail address, a hash of your password,
 when you joined and were last seen, that version and system, your plan (Free, Plus or Pro, and its end date) and
 those computer codes, so that accounts can be checked and banned for breaking the [terms of
