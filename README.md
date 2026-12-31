@@ -44,6 +44,10 @@ https://silakon.com/pricing; your designs stay on your computer either way). No 
   optional style hints (Verible for Verilog, VSG for VHDL).
 - **Learn and practise**: 35 runnable explanations of Verilog constructs and 21 graded exercises.
 - **Settings**: editor text size, indentation, wrap long lines, and saving automatically.
+- **Easier to start** (new in 0.1.14): a welcome tour, a Simple top bar, light or dark look and interface size in
+  Settings > Appearance.
+- **Work as a team** (new in 0.1.14): Get latest combines your work with your team's; the Combine window shows both
+  side by side when you both changed the same lines.
 - **Use it without an account** (new in 0.1.11): press **Try Silakon without an account** on the first screen.
 - **Open from a GitHub link** (new in 0.1.11): paste the link of any public GitHub repository to get it as a new project.
 - **Reconnects by itself** (new in 0.1.10): if the connection drops or Studio stops (for example after a crash), the
@@ -61,14 +65,14 @@ About (ⓘ). **UVM is not supported.** Xilinx and Intel chips need their vendors
 
 ## Download and install
 
-**Open [silakon.pages.dev](https://silakon.pages.dev) and press the button for your system.** It downloads a normal
+**Open [silakon.com](https://silakon.com) and press the button for your system.** It downloads a normal
 double-click installer. The same files are on the **Releases** page (each with a `.sha256` next to it):
 
-- Ubuntu: [silakon-studio-0.1.13-linux-amd64.deb](https://silakon.com/download/silakon-studio-0.1.13-linux-amd64.deb) (447 MB)
-- Windows: [silakon-studio-0.1.13-windows-setup.exe](https://silakon.com/download/silakon-studio-0.1.13-windows-setup.exe) (309 MB, preview)
+- Ubuntu: [silakon-studio-0.1.14-linux-amd64.deb](https://silakon.com/download/silakon-studio-0.1.14-linux-amd64.deb) (447 MB)
+- Windows: [silakon-studio-0.1.14-windows-setup.exe](https://silakon.com/download/silakon-studio-0.1.14-windows-setup.exe) (310 MB, preview)
 
 **Ubuntu** (64-bit): double-click the file, click **Install**, then open **Silakon Studio** from your applications.
-If double-click does nothing: `sudo apt install ./silakon-studio-0.1.13-linux-amd64.deb`.
+If double-click does nothing: `sudo apt install ./silakon-studio-0.1.14-linux-amd64.deb`.
 The Verilator simulator also needs a C++ compiler (`g++` and `make`); Icarus works without it.
 
 **Windows 10/11** (preview, tried by one outside user so far): double-click the file. If Windows says "Windows
